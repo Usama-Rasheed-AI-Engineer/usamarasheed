@@ -23,8 +23,8 @@ export default function ContactSection() {
     formData.append("_captcha", "false");
 
     try {
-      // Using the secure token from the activation email
-      const response = await fetch("https://formsubmit.co/ajax/1d07607f0a6f9d742c51d45ad5b7d50c", {
+      // Using the user's email address to ensure proper activation
+      const response = await fetch("https://formsubmit.co/ajax/usamarasheed01111@gmail.com", {
         method: "POST",
         headers: {
           Accept: "application/json",
